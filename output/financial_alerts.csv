@@ -1,0 +1,58 @@
+company_id,year,alert,severity
+ADANIENT,2024-03,Negative free cash flow,medium
+ADANIGREEN,2024-03,Negative free cash flow,medium
+ADANIGREEN,2024-03,Weak interest coverage,high
+AMBUJACEM,2024-03,ROE deterioration,high
+AMBUJACEM,2024-03,Negative free cash flow,medium
+AXISBANK,2024-03,Negative free cash flow,medium
+AXISBANK,2024-03,Weak interest coverage,high
+BAJAJ-AUTO,2024-03,Leverage increase,medium
+BAJAJFINSV,2024-03,Negative free cash flow,medium
+BAJFINANCE,2024-03,Negative free cash flow,medium
+BANKBARODA,2024-03,Negative free cash flow,medium
+BANKBARODA,2024-03,Weak interest coverage,high
+BEL,2024-03,Negative free cash flow,medium
+BHARTIARTL,2024-03,ROE deterioration,high
+BHEL,2024-03,ROE deterioration,high
+BHEL,2024-03,Leverage increase,medium
+BHEL,2024-03,Negative free cash flow,medium
+BHEL,2024-03,Weak interest coverage,high
+CANBK,2024-03,Weak interest coverage,high
+CHOLAFIN,2024-03,Negative free cash flow,medium
+DLF,2024-03,Leverage increase,medium
+GODREJCP,2024-03,ROE deterioration,high
+GODREJCP,2024-03,Leverage increase,medium
+GODREJCP,2024-03,Negative free cash flow,medium
+GRASIM,2024-03,ROE deterioration,high
+GRASIM,2024-03,Negative free cash flow,medium
+HAL,2024-03,Leverage increase,medium
+HDFCBANK,2024-03,Weak interest coverage,high
+HDFCLIFE,2024-03,Negative free cash flow,medium
+ICICIBANK,2024-03,Weak interest coverage,high
+INDUSINDBK,2024-03,Negative free cash flow,medium
+INDUSINDBK,2024-03,Weak interest coverage,high
+IRFC,2024-03,Weak interest coverage,high
+JINDALSTEL,2024-03,Negative free cash flow,medium
+JSWENERGY,2024-03,Negative free cash flow,medium
+JSWSTEEL,2024-03,Negative free cash flow,medium
+KOTAKBANK,2024-03,Weak interest coverage,high
+LICI,2024-03,ROE deterioration,high
+LODHA,2024-03,Negative free cash flow,medium
+M&M,2024-03,Negative free cash flow,medium
+NAUKRI,2024-03,Negative free cash flow,medium
+PFC,2024-03,Negative free cash flow,medium
+PFC,2024-03,Weak interest coverage,high
+PNB,2024-03,Negative free cash flow,medium
+RECLTD,2024-03,Negative free cash flow,medium
+RECLTD,2024-03,Weak interest coverage,high
+SBILIFE,2024-03,Negative free cash flow,medium
+SBIN,2024-03,Weak interest coverage,high
+SHREECEM,2024-03,ROE deterioration,high
+SHRIRAMFIN,2024-03,Negative free cash flow,medium
+SHRIRAMFIN,2024-03,Weak interest coverage,high
+SIEMENS,2024-09,Leverage increase,medium
+TATACONSUM,2024-03,Leverage increase,medium
+TATASTEEL,2024-03,ROE deterioration,high
+TECHM,2024-03,ROE deterioration,high
+TITAN,2024-03,Leverage increase,medium
+TVSMOTOR,2024-03,Negative free cash flow,medium

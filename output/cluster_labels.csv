@@ -1,0 +1,93 @@
+company_id,cluster_id,cluster_name,distance_from_centroid
+ABB,0,High-Quality Compounders,0.925
+ADANIENSOL,0,High-Quality Compounders,1.324
+ADANIENT,0,High-Quality Compounders,1.425
+ADANIGREEN,1,Lending Institutions (Banks & NBFCs),2.519
+ADANIPORTS,4,Diversified / Insurance-Financial Mix (Volatile FCF),1.379
+ADANIPOWER,0,High-Quality Compounders,1.087
+AMBUJACEM,0,High-Quality Compounders,0.638
+APOLLOHOSP,0,High-Quality Compounders,0.526
+ASIANPAINT,0,High-Quality Compounders,0.356
+ATGL,0,High-Quality Compounders,1.346
+AXISBANK,1,Lending Institutions (Banks & NBFCs),0.899
+BAJAJ-AUTO,0,High-Quality Compounders,0.631
+BAJAJFINSV,1,Lending Institutions (Banks & NBFCs),1.026
+BAJAJHLDNG,4,Diversified / Insurance-Financial Mix (Volatile FCF),2.454
+BAJFINANCE,1,Lending Institutions (Banks & NBFCs),1.604
+BANKBARODA,1,Lending Institutions (Banks & NBFCs),1.803
+BEL,2,Capital-Light Outliers (Extreme ROE),0.761
+BHARTIARTL,4,Diversified / Insurance-Financial Mix (Volatile FCF),1.283
+BHEL,0,High-Quality Compounders,2.449
+BOSCHLTD,0,High-Quality Compounders,0.97
+BPCL,0,High-Quality Compounders,0.536
+BRITANNIA,0,High-Quality Compounders,1.57
+CANBK,1,Lending Institutions (Banks & NBFCs),2.704
+CHOLAFIN,1,Lending Institutions (Banks & NBFCs),0.923
+CIPLA,3,Defensive Dividend Payers,0.0
+COALINDIA,4,Diversified / Insurance-Financial Mix (Volatile FCF),1.129
+DABUR,0,High-Quality Compounders,0.893
+DIVISLAB,0,High-Quality Compounders,0.744
+DLF,0,High-Quality Compounders,2.466
+DMART,0,High-Quality Compounders,1.332
+DRREDDY,0,High-Quality Compounders,1.251
+EICHERMOT,0,High-Quality Compounders,0.514
+GAIL,0,High-Quality Compounders,0.352
+GODREJCP,0,High-Quality Compounders,0.7
+GRASIM,0,High-Quality Compounders,0.912
+HAL,2,Capital-Light Outliers (Extreme ROE),0.761
+HAVELLS,0,High-Quality Compounders,0.932
+HCLTECH,0,High-Quality Compounders,0.45
+HDFCBANK,1,Lending Institutions (Banks & NBFCs),0.592
+HDFCLIFE,4,Diversified / Insurance-Financial Mix (Volatile FCF),1.349
+HEROMOTOCO,4,Diversified / Insurance-Financial Mix (Volatile FCF),1.716
+HINDALCO,4,Diversified / Insurance-Financial Mix (Volatile FCF),0.614
+HINDUNILVR,4,Diversified / Insurance-Financial Mix (Volatile FCF),0.734
+ICICIBANK,1,Lending Institutions (Banks & NBFCs),0.576
+ICICIGI,4,Diversified / Insurance-Financial Mix (Volatile FCF),0.741
+ICICIPRULI,4,Diversified / Insurance-Financial Mix (Volatile FCF),2.258
+INDIGO,4,Diversified / Insurance-Financial Mix (Volatile FCF),2.418
+INDUSINDBK,1,Lending Institutions (Banks & NBFCs),0.664
+INFY,0,High-Quality Compounders,0.374
+IOC,0,High-Quality Compounders,0.588
+IRCTC,0,High-Quality Compounders,1.324
+IRFC,1,Lending Institutions (Banks & NBFCs),1.849
+ITC,0,High-Quality Compounders,0.89
+JINDALSTEL,0,High-Quality Compounders,1.376
+JIOFIN,4,Diversified / Insurance-Financial Mix (Volatile FCF),0.834
+JSWENERGY,0,High-Quality Compounders,1.403
+JSWSTEEL,0,High-Quality Compounders,0.621
+KOTAKBANK,4,Diversified / Insurance-Financial Mix (Volatile FCF),1.346
+LICI,0,High-Quality Compounders,2.086
+LODHA,0,High-Quality Compounders,2.127
+LT,0,High-Quality Compounders,0.91
+LTIM,0,High-Quality Compounders,2.628
+M&M,0,High-Quality Compounders,0.848
+MARUTI,0,High-Quality Compounders,0.343
+MOTHERSON,0,High-Quality Compounders,0.639
+NAUKRI,0,High-Quality Compounders,0.875
+NESTLEIND,0,High-Quality Compounders,0.57
+NHPC,0,High-Quality Compounders,2.02
+NTPC,0,High-Quality Compounders,0.474
+ONGC,0,High-Quality Compounders,0.611
+PFC,1,Lending Institutions (Banks & NBFCs),1.284
+PIDILITIND,0,High-Quality Compounders,0.447
+PNB,1,Lending Institutions (Banks & NBFCs),1.373
+POWERGRID,4,Diversified / Insurance-Financial Mix (Volatile FCF),1.527
+RECLTD,1,Lending Institutions (Banks & NBFCs),2.028
+RELIANCE,0,High-Quality Compounders,0.254
+SBILIFE,0,High-Quality Compounders,2.008
+SBIN,0,High-Quality Compounders,1.929
+SHREECEM,0,High-Quality Compounders,0.295
+SHRIRAMFIN,1,Lending Institutions (Banks & NBFCs),1.387
+SIEMENS,0,High-Quality Compounders,1.383
+SUNPHARMA,0,High-Quality Compounders,1.083
+TATACONSUM,0,High-Quality Compounders,1.715
+TATAMOTORS,0,High-Quality Compounders,0.597
+TATAPOWER,0,High-Quality Compounders,0.841
+TATASTEEL,0,High-Quality Compounders,0.628
+TCS,0,High-Quality Compounders,0.353
+TECHM,0,High-Quality Compounders,0.623
+TITAN,0,High-Quality Compounders,1.488
+TORNTPHARM,0,High-Quality Compounders,0.761
+TRENT,0,High-Quality Compounders,3.423
+TVSMOTOR,0,High-Quality Compounders,1.212

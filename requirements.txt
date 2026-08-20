@@ -1,0 +1,13 @@
+pandas
+openpyxl
+pyyaml
+numpy
+matplotlib
+streamlit
+plotly
+reportlab
+fastapi
+uvicorn
+scikit-learn
+pytest
+httpx
